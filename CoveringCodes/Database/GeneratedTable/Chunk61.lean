@@ -220,34 +220,34 @@ def precomputedTable_chunk_61 : Array AnyBoundEntry := #[
     upperTrace := (.lengthenFreeN 8 (.lengthenDummyN 1 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lean_known_bounds_q6_n8_r2_mixed_radius_one_blocks" (primitiveUpper_valid 6 8 2))))) },
   { key := { q := 6, n := 18, r := 4 }
     lowerValue := 50316663
-    upperValue := 6651279360
+    upperValue := 4620623616
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 18 4))
-    upperTrace := (.lengthenFreeN 9 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))) },
+    upperTrace := (.lengthenFreeN 8 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))) },
   { key := { q := 6, n := 18, r := 5 }
     lowerValue := 3527194
-    upperValue := 1108546560
+    upperValue := 770103936
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 18 5))
-    upperTrace := (.lengthenFreeN 7 (.lengthenDummyN 1 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 6 (.lengthenDummyN 1 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 18, r := 6 }
     lowerValue := 318514
-    upperValue := 184757760
+    upperValue := 128350656
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 18 6))
-    upperTrace := (.lengthenFreeN 6 (.lengthenDummyN 2 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 5 (.lengthenDummyN 2 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 18, r := 7 }
     lowerValue := 36206
-    upperValue := 30792960
+    upperValue := 21391776
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 18 7))
-    upperTrace := (.lengthenFreeN 5 (.lengthenDummyN 3 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 4 (.lengthenDummyN 3 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 18, r := 8 }
     lowerValue := 5105
-    upperValue := 5132160
+    upperValue := 3565296
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 18 8))
-    upperTrace := (.lengthenFreeN 4 (.lengthenDummyN 4 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 3 (.lengthenDummyN 4 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 18, r := 9 }
     lowerValue := 885
-    upperValue := 855360
+    upperValue := 594216
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 18 9))
-    upperTrace := (.lengthenFreeN 3 (.lengthenDummyN 5 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 2 (.lengthenDummyN 5 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 18, r := 10 }
     lowerValue := 188
     upperValue := 46656
@@ -465,34 +465,34 @@ def precomputedTable_chunk_61 : Array AnyBoundEntry := #[
     upperTrace := (.lengthenFreeN 9 (.lengthenDummyN 1 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lean_known_bounds_q6_n8_r2_mixed_radius_one_blocks" (primitiveUpper_valid 6 8 2))))) },
   { key := { q := 6, n := 19, r := 4 }
     lowerValue := 239152550
-    upperValue := 39907676160
+    upperValue := 27723741696
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 19 4))
-    upperTrace := (.lengthenFreeN 10 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))) },
+    upperTrace := (.lengthenFreeN 9 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))) },
   { key := { q := 6, n := 19, r := 5 }
     lowerValue := 15670618
-    upperValue := 6651279360
+    upperValue := 4620623616
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 19 5))
-    upperTrace := (.lengthenFreeN 8 (.lengthenDummyN 1 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 7 (.lengthenDummyN 1 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 19, r := 6 }
     lowerValue := 1316616
-    upperValue := 1108546560
+    upperValue := 770103936
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 19 6))
-    upperTrace := (.lengthenFreeN 7 (.lengthenDummyN 2 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 6 (.lengthenDummyN 2 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 19, r := 7 }
     lowerValue := 138511
-    upperValue := 184757760
+    upperValue := 128350656
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 19 7))
-    upperTrace := (.lengthenFreeN 6 (.lengthenDummyN 3 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 5 (.lengthenDummyN 3 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 19, r := 8 }
     lowerValue := 17963
-    upperValue := 30792960
+    upperValue := 21391776
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 19 8))
-    upperTrace := (.lengthenFreeN 5 (.lengthenDummyN 4 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 4 (.lengthenDummyN 4 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 19, r := 9 }
     lowerValue := 2843
-    upperValue := 5132160
+    upperValue := 3565296
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 19 9))
-    upperTrace := (.lengthenFreeN 4 (.lengthenDummyN 5 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 3 (.lengthenDummyN 5 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 19, r := 10 }
     lowerValue := 546
     upperValue := 279936
@@ -710,34 +710,34 @@ def precomputedTable_chunk_61 : Array AnyBoundEntry := #[
     upperTrace := (.lengthenFreeN 10 (.lengthenDummyN 1 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lean_known_bounds_q6_n8_r2_mixed_radius_one_blocks" (primitiveUpper_valid 6 8 2))))) },
   { key := { q := 6, n := 20, r := 4 }
     lowerValue := 1151373351
-    upperValue := 239446056960
+    upperValue := 166342450176
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 20 4))
-    upperTrace := (.lengthenFreeN 11 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))) },
+    upperTrace := (.lengthenFreeN 10 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))) },
   { key := { q := 6, n := 20, r := 5 }
     lowerValue := 70820819
-    upperValue := 39907676160
+    upperValue := 27723741696
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 20 5))
-    upperTrace := (.lengthenFreeN 9 (.lengthenDummyN 1 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 8 (.lengthenDummyN 1 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 20, r := 6 }
     lowerValue := 5562809
-    upperValue := 6651279360
+    upperValue := 4620623616
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 20 6))
-    upperTrace := (.lengthenFreeN 8 (.lengthenDummyN 2 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 7 (.lengthenDummyN 2 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 20, r := 7 }
     lowerValue := 544598
-    upperValue := 1108546560
+    upperValue := 770103936
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 20 7))
-    upperTrace := (.lengthenFreeN 7 (.lengthenDummyN 3 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 6 (.lengthenDummyN 3 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 20, r := 8 }
     lowerValue := 65382
-    upperValue := 184757760
+    upperValue := 128350656
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 20 8))
-    upperTrace := (.lengthenFreeN 6 (.lengthenDummyN 4 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 5 (.lengthenDummyN 4 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 20, r := 9 }
     lowerValue := 9523
-    upperValue := 30792960
+    upperValue := 21391776
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 20 9))
-    upperTrace := (.lengthenFreeN 5 (.lengthenDummyN 5 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 4 (.lengthenDummyN 5 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 20, r := 10 }
     lowerValue := 1671
     upperValue := 1679616
@@ -955,34 +955,34 @@ def precomputedTable_chunk_61 : Array AnyBoundEntry := #[
     upperTrace := (.lengthenFreeN 11 (.lengthenDummyN 1 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lean_known_bounds_q6_n8_r2_mixed_radius_one_blocks" (primitiveUpper_valid 6 8 2))))) },
   { key := { q := 6, n := 21, r := 4 }
     lowerValue := 5607273866
-    upperValue := 1436676341760
+    upperValue := 998054701056
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 21 4))
-    upperTrace := (.lengthenFreeN 12 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))) },
+    upperTrace := (.lengthenFreeN 11 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))) },
   { key := { q := 6, n := 21, r := 5 }
     lowerValue := 324978112
-    upperValue := 239446056960
+    upperValue := 166342450176
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 21 5))
-    upperTrace := (.lengthenFreeN 10 (.lengthenDummyN 1 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 9 (.lengthenDummyN 1 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 21, r := 6 }
     lowerValue := 23964913
-    upperValue := 39907676160
+    upperValue := 27723741696
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 21 6))
-    upperTrace := (.lengthenFreeN 9 (.lengthenDummyN 2 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 8 (.lengthenDummyN 2 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 21, r := 7 }
     lowerValue := 2193750
-    upperValue := 6651279360
+    upperValue := 4620623616
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 21 7))
-    upperTrace := (.lengthenFreeN 8 (.lengthenDummyN 3 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 7 (.lengthenDummyN 3 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 21, r := 8 }
     lowerValue := 245139
-    upperValue := 1108546560
+    upperValue := 770103936
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 21 8))
-    upperTrace := (.lengthenFreeN 7 (.lengthenDummyN 4 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 6 (.lengthenDummyN 4 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 21, r := 9 }
     lowerValue := 33059
-    upperValue := 184757760
+    upperValue := 128350656
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 21 9))
-    upperTrace := (.lengthenFreeN 6 (.lengthenDummyN 5 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 5 (.lengthenDummyN 5 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 21, r := 10 }
     lowerValue := 5340
     upperValue := 10077696
@@ -1200,34 +1200,34 @@ def precomputedTable_chunk_61 : Array AnyBoundEntry := #[
     upperTrace := (.lengthenFreeN 12 (.lengthenDummyN 1 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lean_known_bounds_q6_n8_r2_mixed_radius_one_blocks" (primitiveUpper_valid 6 8 2))))) },
   { key := { q := 6, n := 22, r := 4 }
     lowerValue := 27592138846
-    upperValue := 8620058050560
+    upperValue := 5988328206336
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 22 4))
-    upperTrace := (.lengthenFreeN 13 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))) },
+    upperTrace := (.lengthenFreeN 12 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))) },
   { key := { q := 6, n := 22, r := 5 }
     lowerValue := 1511780842
-    upperValue := 1436676341760
+    upperValue := 998054701056
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 22 5))
-    upperTrace := (.lengthenFreeN 11 (.lengthenDummyN 1 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 10 (.lengthenDummyN 1 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 22, r := 6 }
     lowerValue := 105054299
-    upperValue := 239446056960
+    upperValue := 166342450176
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 22 6))
-    upperTrace := (.lengthenFreeN 10 (.lengthenDummyN 2 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 9 (.lengthenDummyN 2 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 22, r := 7 }
     lowerValue := 9029632
-    upperValue := 39907676160
+    upperValue := 27723741696
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 22 7))
-    upperTrace := (.lengthenFreeN 9 (.lengthenDummyN 3 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 8 (.lengthenDummyN 3 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 22, r := 8 }
     lowerValue := 943615
-    upperValue := 6651279360
+    upperValue := 4620623616
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 22 8))
-    upperTrace := (.lengthenFreeN 8 (.lengthenDummyN 4 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 7 (.lengthenDummyN 4 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 22, r := 9 }
     lowerValue := 118471
-    upperValue := 1108546560
+    upperValue := 770103936
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 22 9))
-    upperTrace := (.lengthenFreeN 7 (.lengthenDummyN 5 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) },
+    upperTrace := (.lengthenFreeN 6 (.lengthenDummyN 5 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))))) },
   { key := { q := 6, n := 22, r := 10 }
     lowerValue := 17725
     upperValue := 60466176

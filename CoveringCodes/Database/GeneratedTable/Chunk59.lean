@@ -760,9 +760,9 @@ def precomputedTable_chunk_59 : Array AnyBoundEntry := #[
     upperTrace := (.lengthenDummyN 1 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lean_known_bounds_q6_n8_r2_mixed_radius_one_blocks" (primitiveUpper_valid 6 8 2)))) },
   { key := { q := 6, n := 10, r := 4 }
     lowerValue := 411
-    upperValue := 3960
+    upperValue := 2751
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 10 4))
-    upperTrace := (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))) },
+    upperTrace := (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4)) },
   { key := { q := 6, n := 10, r := 5 }
     lowerValue := 65
     upperValue := 660
@@ -1005,14 +1005,14 @@ def precomputedTable_chunk_59 : Array AnyBoundEntry := #[
     upperTrace := (.lengthenFreeN 1 (.lengthenDummyN 1 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lean_known_bounds_q6_n8_r2_mixed_radius_one_blocks" (primitiveUpper_valid 6 8 2))))) },
   { key := { q := 6, n := 11, r := 4 }
     lowerValue := 1590
-    upperValue := 23760
+    upperValue := 16506
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 11 4))
-    upperTrace := (.lengthenFreeN 2 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))) },
+    upperTrace := (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))) },
   { key := { q := 6, n := 11, r := 5 }
     lowerValue := 217
-    upperValue := 3960
+    upperValue := 2751
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 11 5))
-    upperTrace := (.lengthenDummyN 1 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4)))) },
+    upperTrace := (.lengthenDummyN 1 (by decide : 0 < 6) (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))) },
   { key := { q := 6, n := 11, r := 6 }
     lowerValue := 41
     upperValue := 660
@@ -1250,13 +1250,13 @@ def precomputedTable_chunk_59 : Array AnyBoundEntry := #[
     upperTrace := (.lengthenFreeN 2 (.lengthenDummyN 1 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lean_known_bounds_q6_n8_r2_mixed_radius_one_blocks" (primitiveUpper_valid 6 8 2))))) },
   { key := { q := 6, n := 12, r := 4 }
     lowerValue := 6430
-    upperValue := 142560
+    upperValue := 99036
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 12 4))
-    upperTrace := (.lengthenFreeN 3 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))) },
+    upperTrace := (.lengthenFreeN 2 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4))) },
   { key := { q := 6, n := 12, r := 5 }
     lowerValue := 774
-    upperValue := 23760
+    upperValue := 16506
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 6 12 5))
-    upperTrace := (.lengthenFreeN 1 (.lengthenDummyN 1 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 9 4))))) }]
+    upperTrace := (.lengthenDummyN 1 (by decide : 0 < 6) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 6 10 4)))) }]
 
 end CoveringCodes.Database

@@ -45,6 +45,7 @@ private def primitiveUpperSources : List UpperBoundSource := [
   Senary684LRAT.upperSource,
   Senary694LRAT.upperSource,
   Senary695LRAT.upperSource,
+  Senary1064LRAT.upperSource,
   smallExplicitSeptenary731UpperSource,
   Septenary784LRAT.upperSource,
   Septenary795LRAT.upperSource,
