@@ -25,9 +25,9 @@ def precomputedTable_chunk_80 : Array AnyBoundEntry := #[
     upperTrace := (.lengthenDummyN 6 (by decide : 0 < 8) (.primitive "lean_K_8_10_4_stage2_gf8_product_upper" (primitiveUpper_valid 8 10 4))) },
   { key := { q := 8, n := 16, r := 11 }
     lowerValue := 25
-    upperValue := 2592
+    upperValue := 1883
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 8 16 11))
-    upperTrace := (.lengthenDummyN 5 (by decide : 0 < 8) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 8 10 6)))) },
+    upperTrace := (.lengthenDummyN 6 (by decide : 0 < 8) (.primitive "lit_marosi_2026" (primitiveUpper_valid 8 10 5))) },
   { key := { q := 8, n := 16, r := 12 }
     lowerValue := 8
     upperValue := 324
@@ -275,9 +275,9 @@ def precomputedTable_chunk_80 : Array AnyBoundEntry := #[
     upperTrace := (.lengthenDummyN 7 (by decide : 0 < 8) (.primitive "lean_K_8_10_4_stage2_gf8_product_upper" (primitiveUpper_valid 8 10 4))) },
   { key := { q := 8, n := 17, r := 12 }
     lowerValue := 20
-    upperValue := 2592
+    upperValue := 1883
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 8 17 12))
-    upperTrace := (.lengthenDummyN 6 (by decide : 0 < 8) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 8 10 6)))) },
+    upperTrace := (.lengthenDummyN 7 (by decide : 0 < 8) (.primitive "lit_marosi_2026" (primitiveUpper_valid 8 10 5))) },
   { key := { q := 8, n := 17, r := 13 }
     lowerValue := 8
     upperValue := 324
@@ -525,9 +525,9 @@ def precomputedTable_chunk_80 : Array AnyBoundEntry := #[
     upperTrace := (.lengthenDummyN 8 (by decide : 0 < 8) (.primitive "lean_K_8_10_4_stage2_gf8_product_upper" (primitiveUpper_valid 8 10 4))) },
   { key := { q := 8, n := 18, r := 13 }
     lowerValue := 16
-    upperValue := 2592
+    upperValue := 1883
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 8 18 13))
-    upperTrace := (.lengthenDummyN 7 (by decide : 0 < 8) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 8 10 6)))) },
+    upperTrace := (.lengthenDummyN 8 (by decide : 0 < 8) (.primitive "lit_marosi_2026" (primitiveUpper_valid 8 10 5))) },
   { key := { q := 8, n := 18, r := 14 }
     lowerValue := 8
     upperValue := 64

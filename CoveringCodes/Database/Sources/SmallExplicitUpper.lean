@@ -30,6 +30,7 @@ import CoveringCodes.Database.Sources.SmallExplicitUpper.K_8_3_1
 import CoveringCodes.Database.Sources.SmallExplicitUpper.K_8_6_4
 import CoveringCodes.Database.Sources.SmallExplicitUpper.K_8_8_4
 import CoveringCodes.Database.Sources.SmallExplicitUpper.K_8_8_5
+import CoveringCodes.Database.Sources.SmallExplicitUpper.K_8_10_5
 import CoveringCodes.Database.Sources.SmallExplicitUpper.K_8_10_6
 import CoveringCodes.Database.Sources.SmallExplicitUpper.K_9_3_1
 import CoveringCodes.Database.Sources.SmallExplicitUpper.K_9_9_5

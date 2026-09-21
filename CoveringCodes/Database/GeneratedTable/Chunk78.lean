@@ -1025,9 +1025,9 @@ def precomputedTable_chunk_78 : Array AnyBoundEntry := #[
     upperTrace := (.primitive "lean_K_8_10_4_stage2_gf8_product_upper" (primitiveUpper_valid 8 10 4)) },
   { key := { q := 8, n := 10, r := 5 }
     lowerValue := 225
-    upperValue := 3393
+    upperValue := 1883
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 8 10 5))
-    upperTrace := (.alphabetProject (by decide : 0 < 8) (by decide : 8 ≤ 9) (.primitive "lit_marosi_2026" (primitiveUpper_valid 9 10 5))) },
+    upperTrace := (.primitive "lit_marosi_2026" (primitiveUpper_valid 8 10 5)) },
   { key := { q := 8, n := 10, r := 6 }
     lowerValue := 37
     upperValue := 324

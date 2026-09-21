@@ -25,9 +25,9 @@ def precomputedTable_chunk_79 : Array AnyBoundEntry := #[
     upperTrace := (.lengthenDummyN 1 (by decide : 0 < 8) (.primitive "lean_K_8_10_4_stage2_gf8_product_upper" (primitiveUpper_valid 8 10 4))) },
   { key := { q := 8, n := 11, r := 6 }
     lowerValue := 137
-    upperValue := 2592
+    upperValue := 1883
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 8 11 6))
-    upperTrace := (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 8 10 6))) },
+    upperTrace := (.lengthenDummyN 1 (by decide : 0 < 8) (.primitive "lit_marosi_2026" (primitiveUpper_valid 8 10 5))) },
   { key := { q := 8, n := 11, r := 7 }
     lowerValue := 26
     upperValue := 324
@@ -275,9 +275,9 @@ def precomputedTable_chunk_79 : Array AnyBoundEntry := #[
     upperTrace := (.lengthenDummyN 2 (by decide : 0 < 8) (.primitive "lean_K_8_10_4_stage2_gf8_product_upper" (primitiveUpper_valid 8 10 4))) },
   { key := { q := 8, n := 12, r := 7 }
     lowerValue := 89
-    upperValue := 2592
+    upperValue := 1883
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 8 12 7))
-    upperTrace := (.lengthenDummyN 1 (by decide : 0 < 8) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 8 10 6)))) },
+    upperTrace := (.lengthenDummyN 2 (by decide : 0 < 8) (.primitive "lit_marosi_2026" (primitiveUpper_valid 8 10 5))) },
   { key := { q := 8, n := 12, r := 8 }
     lowerValue := 19
     upperValue := 324
@@ -525,9 +525,9 @@ def precomputedTable_chunk_79 : Array AnyBoundEntry := #[
     upperTrace := (.lengthenDummyN 3 (by decide : 0 < 8) (.primitive "lean_K_8_10_4_stage2_gf8_product_upper" (primitiveUpper_valid 8 10 4))) },
   { key := { q := 8, n := 13, r := 8 }
     lowerValue := 61
-    upperValue := 2592
+    upperValue := 1883
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 8 13 8))
-    upperTrace := (.lengthenDummyN 2 (by decide : 0 < 8) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 8 10 6)))) },
+    upperTrace := (.lengthenDummyN 3 (by decide : 0 < 8) (.primitive "lit_marosi_2026" (primitiveUpper_valid 8 10 5))) },
   { key := { q := 8, n := 13, r := 9 }
     lowerValue := 15
     upperValue := 324
@@ -775,9 +775,9 @@ def precomputedTable_chunk_79 : Array AnyBoundEntry := #[
     upperTrace := (.lengthenDummyN 4 (by decide : 0 < 8) (.primitive "lean_K_8_10_4_stage2_gf8_product_upper" (primitiveUpper_valid 8 10 4))) },
   { key := { q := 8, n := 14, r := 9 }
     lowerValue := 44
-    upperValue := 2592
+    upperValue := 1883
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 8 14 9))
-    upperTrace := (.lengthenDummyN 3 (by decide : 0 < 8) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 8 10 6)))) },
+    upperTrace := (.lengthenDummyN 4 (by decide : 0 < 8) (.primitive "lit_marosi_2026" (primitiveUpper_valid 8 10 5))) },
   { key := { q := 8, n := 14, r := 10 }
     lowerValue := 12
     upperValue := 324
@@ -1025,9 +1025,9 @@ def precomputedTable_chunk_79 : Array AnyBoundEntry := #[
     upperTrace := (.lengthenDummyN 5 (by decide : 0 < 8) (.primitive "lean_K_8_10_4_stage2_gf8_product_upper" (primitiveUpper_valid 8 10 4))) },
   { key := { q := 8, n := 15, r := 10 }
     lowerValue := 33
-    upperValue := 2592
+    upperValue := 1883
     lowerTrace := (.primitive "rule_sphere_covering_bound" (primitiveLower_valid 8 15 10))
-    upperTrace := (.lengthenDummyN 4 (by decide : 0 < 8) (.lengthenFreeN 1 (.primitive "lit_marosi_2026" (primitiveUpper_valid 8 10 6)))) },
+    upperTrace := (.lengthenDummyN 5 (by decide : 0 < 8) (.primitive "lit_marosi_2026" (primitiveUpper_valid 8 10 5))) },
   { key := { q := 8, n := 15, r := 11 }
     lowerValue := 10
     upperValue := 324
