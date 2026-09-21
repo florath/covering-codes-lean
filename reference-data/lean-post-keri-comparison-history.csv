@@ -1,4 +1,5 @@
 timestamp_utc,total,ref_tight,exact,ref_lo,ref_hi,we_lo,we_tight,we_hi,agree_lo,agree_hi,partial,missing,contrad,commit,improvement
+2026-09-21T15:05:14Z,1145,604,451,68,1,1,0,0,0,0,20,0,0,d0f71fc0677b,"K_8(10,5)<=1883, via coordinate-partitioned SAT-UNSAT+LRAT (K=2, 64 slices) -- last of the 4 large deferred cells"
 2026-09-21T13:39:24Z,1145,605,451,68,1,1,0,0,0,0,19,0,0,5c489244163a,"K_9(10,5)<=3393, via coordinate-partitioned SAT-UNSAT+LRAT (K=2, 81 slices)"
 2026-09-21T10:03:50Z,1145,606,451,68,1,1,0,0,0,0,18,0,0,c6e30664c692,"K_6(10,4)<=2751, via coordinate-partitioned SAT-UNSAT+LRAT (K=2, 36 slices)"
 2026-09-21T08:59:12Z,1145,607,451,68,1,1,0,0,0,0,17,0,0,0314f68ffdda,"K_10(10,6)<=802, first cell via coordinate-partitioned SAT-UNSAT+LRAT (K=2, 100 slices)"
