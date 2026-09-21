@@ -1,4 +1,5 @@
 timestamp_utc,total,ref_tight,exact,ref_lo,ref_hi,we_lo,we_tight,we_hi,agree_lo,agree_hi,partial,missing,contrad,commit,improvement
+2026-09-21T10:03:50Z,1145,606,451,68,1,1,0,0,0,0,18,0,0,c6e30664c692,"K_6(10,4)<=2751, via coordinate-partitioned SAT-UNSAT+LRAT (K=2, 36 slices)"
 2026-09-21T08:59:12Z,1145,607,451,68,1,1,0,0,0,0,17,0,0,0314f68ffdda,"K_10(10,6)<=802, first cell via coordinate-partitioned SAT-UNSAT+LRAT (K=2, 100 slices)"
 2026-09-19T09:19:52Z,1145,608,451,68,1,1,0,0,0,0,16,0,0,03b92bad6706,"K_6(8,3)<=1005, K_6(8,4)<=166, K_6(9,4)<=660, K_6(9,5)<=119, K_7(8,4)<=316, K_7(9,5)<=240, K_8(8,4)<=505, K_8(10,6)<=324, K_9(9,5)<=684"
 2026-09-16T09:34:19Z,1145,615,451,70,1,1,0,0,0,0,7,0,0,9ec0e262dc94,"K_8(6,4)<=19, K_8(8,5)<=79, K_12(6,4)<=39, K_13(6,4)<=45, K_14(6,4)<=50, K_15(6,4)<=57"
