@@ -57,6 +57,7 @@ private def primitiveUpperSources : List UpperBoundSource := [
   smallExplicitNonary931UpperSource,
   Nonary995LRAT.upperSource,
   smallExplicitDenary1031UpperSource,
+  Denary10106LRAT.upperSource,
   smallExplicitElevenary1131UpperSource,
   smallExplicitDuodenary1231UpperSource,
   Duodenary664LRAT.upperSource,
