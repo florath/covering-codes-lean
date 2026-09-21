@@ -146,6 +146,7 @@ codewords (no risk of divergent per-slice copies).
 -/
 
 set_option maxRecDepth 100000
+set_option maxHeartbeats 0
 
 namespace CoveringCodes
 namespace Database
@@ -167,9 +168,11 @@ theorem getD_lt_of_forall_mem_lt {c : List Nat} (h : ∀ d ∈ c, d < __Q__) :
           exact ih (fun d hd => h d (List.mem_cons_of_mem _ hd)) j
 
 set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 theorem code_entries_ltQ : ∀ c ∈ fullCode, ∀ d ∈ c, d < __Q__ := by decide
 
 set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
 theorem code_length : fullCode.length = __M__ := by decide
 
 end __PREFIX__Base
